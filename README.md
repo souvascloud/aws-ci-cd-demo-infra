@@ -39,8 +39,8 @@ This Terraform project builds a **production-style AWS environment** including:
 
 ###  VPC (Virtual Private Cloud)
 - 1 VPC (CIDR: 10.0.0.0/16)
-- 1 Public Subnet (10.0.1.0/24)
-- 1 Private Subnet (10.0.2.0/24)
+- 2 Public Subnet
+- 2 Private Subnet 
 - Internet Gateway (IGW)
 - Route Tables:
   - Public RT → IGW
