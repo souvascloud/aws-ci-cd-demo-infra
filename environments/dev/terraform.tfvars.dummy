@@ -1,0 +1,34 @@
+##############################################
+# DEV Environment - MASKED terraform.tfvars
+# All sensitive values replaced with placeholders.
+##############################################
+
+##############
+# AWS SETTINGS
+##############
+
+aws_region      = "ap-south-1"
+project_name    = "aws-ci-cd-demo"
+
+
+##############
+# DATABASE SETTINGS
+##############
+
+db_username = "postgres"
+
+# Masked — put real password here
+db_password = "<DB_PASSWORD_FROM_SSM>"
+
+# Name used only logically, not for RDS creation
+db_name = "demo_db"
+
+
+##############
+# RDS SETTINGS
+##############
+
+allocated_storage      = 20
+instance_class         = "db.t3.micro"
+engine_version         = "15.4"
+max_allocated_storage  = 50

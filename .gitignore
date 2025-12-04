@@ -1,0 +1,80 @@
+##############################################
+# TERRAFORM FILES 
+##############################################
+
+# Local state
+terraform.tfstate
+terraform.tfstate.backup
+
+# Crash logs
+crash.log
+
+# Terraform working directory
+.terraform/
+.terraform.lock.hcl
+
+# Local override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variable files - contain secrets (ALWAYS ignore)
+*.tfvars
+*.tfvars.json
+
+##############################################
+# SSH KEYS / PRIVATE KEYS
+##############################################
+
+# Auto-generated EC2 keypair (from Terraform)
+**/*.pem
+**/*.key
+**/generated-ec2-key.pem
+
+# Mac & Windows key artifacts
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+##############################################
+# AWS CREDENTIALS (NEVER COMMIT)
+##############################################
+.aws/
+credentials
+config
+
+##############################################
+# LOGS & TEMP FILES
+##############################################
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+##############################################
+# IDE / EDITOR FILES
+##############################################
+
+# VS Code
+.vscode/
+
+# IntelliJ / JetBrains
+.idea/
+*.iml
+
+# Node modules (if frontend exists later)
+node_modules/
+dist/
+build/
+
+##############################################
+# PYTHON VENV (if used by CI/CD scripts)
+##############################################
+venv/
+
+github-repo-setup/
